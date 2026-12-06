@@ -1,0 +1,6 @@
+{
+  "name": "Omdown",
+  "description": "Minimalist full-stack media downloader supporting 27 video, social, audio, and image platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
